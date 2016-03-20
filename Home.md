@@ -1,5 +1,6 @@
+
 Wiki 感想1.0
-发现的问题，
+发现的问题：
 1.main函数中针对不同种类的饮品偶尔出现的
 				order = new CoffeeBeverage();
 				order = new Espresso();
